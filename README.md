@@ -4,7 +4,7 @@ Send WhatsApp and Instagram messages with [Airbox](https://airboxhq.dev) from a 
 
 ## Run it
 
-1. Get a test key: sign up at [app.airbox.kz/signup](https://app.airbox.kz/signup). A test key sends to a simulator, so nothing reaches a real phone.
+1. Get a test key: sign up at [app.airboxhq.dev/signup](https://app.airboxhq.dev/signup). A test key sends to a simulator, so nothing reaches a real phone.
 2. Put it in the environment:
 
    ```bash
